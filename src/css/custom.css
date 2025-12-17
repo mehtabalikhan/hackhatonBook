@@ -1,0 +1,104 @@
+/**
+ * Custom CSS for educational content styling
+ */
+
+/* Main content styling for educational modules */
+.educational-content {
+  font-family: 'Georgia', serif;
+  line-height: 1.6;
+}
+
+/* Code block enhancements for technical content */
+.docusaurus-highlight-code-line {
+  background-color: rgba(0, 0, 0, 0.1);
+  display: block;
+  margin: 0 calc(-1 * var(--ifm-pre-padding));
+  padding: 0 var(--ifm-pre-padding);
+}
+
+html[data-theme='dark'] .docusaurus-highlight-code-line {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+/* Special styling for technical diagrams and figures */
+.figure {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.figure img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px;
+  background-color: white;
+}
+
+.figure figcaption {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.5rem;
+}
+
+/* Learning objectives and key points styling */
+.learning-objectives {
+  background-color: #f8f9fa;
+  border-left: 4px solid #007cba;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+.key-points {
+  background-color: #fff3cd;
+  border-left: 4px solid #ffc107;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+/* Code example containers */
+.code-example {
+  margin: 1.5rem 0;
+  border: 1px solid #e1e4e5;
+  border-radius: 6px;
+}
+
+/* Table styling for technical specifications */
+.docMainContainer_main {
+  font-size: 0.9rem;
+}
+
+/* Responsive adjustments for educational content */
+@media (max-width: 996px) {
+  .educational-content {
+    padding: 0 1rem;
+  }
+}
+
+/* Sidebar enhancements for educational navigation */
+.menu {
+  font-size: 0.9rem;
+}
+
+/* Heading enhancements for educational content */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+/* Blockquote styling for important notes */
+blockquote {
+  border-left: 4px solid #28a745;
+  background-color: #f8f9fa;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+}
+
+/* Task list styling for exercises */
+.task-list-item {
+  list-style: none;
+}
+
+.task-list-item input[type="checkbox"] {
+  margin-right: 0.5rem;
+}

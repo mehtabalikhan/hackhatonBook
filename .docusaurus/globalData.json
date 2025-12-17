@@ -1,0 +1,93 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/hackhatonBook/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/hackhatonBook/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "intro",
+              "path": "/hackhatonBook/docs/intro",
+              "sidebar": "modulesSidebar"
+            },
+            {
+              "id": "modules/module-1/chapter-1",
+              "path": "/hackhatonBook/docs/modules/module-1/chapter-1",
+              "sidebar": "modulesSidebar"
+            },
+            {
+              "id": "modules/module-1/chapter-2",
+              "path": "/hackhatonBook/docs/modules/module-1/chapter-2",
+              "sidebar": "modulesSidebar"
+            },
+            {
+              "id": "modules/module-1/index",
+              "path": "/hackhatonBook/docs/modules/module-1/",
+              "sidebar": "modulesSidebar"
+            },
+            {
+              "id": "modules/module-2/chapter-1",
+              "path": "/hackhatonBook/docs/modules/module-2/chapter-1",
+              "sidebar": "modulesSidebar"
+            },
+            {
+              "id": "modules/module-2/chapter-2",
+              "path": "/hackhatonBook/docs/modules/module-2/chapter-2",
+              "sidebar": "modulesSidebar"
+            },
+            {
+              "id": "modules/module-2/index",
+              "path": "/hackhatonBook/docs/modules/module-2/",
+              "sidebar": "modulesSidebar"
+            },
+            {
+              "id": "modules/module-3/chapter-1",
+              "path": "/hackhatonBook/docs/modules/module-3/chapter-1",
+              "sidebar": "modulesSidebar"
+            },
+            {
+              "id": "modules/module-3/chapter-2",
+              "path": "/hackhatonBook/docs/modules/module-3/chapter-2",
+              "sidebar": "modulesSidebar"
+            },
+            {
+              "id": "modules/module-3/index",
+              "path": "/hackhatonBook/docs/modules/module-3/",
+              "sidebar": "modulesSidebar"
+            },
+            {
+              "id": "modules/module-4/chapter-1",
+              "path": "/hackhatonBook/docs/modules/module-4/chapter-1",
+              "sidebar": "modulesSidebar"
+            },
+            {
+              "id": "modules/module-4/chapter-2",
+              "path": "/hackhatonBook/docs/modules/module-4/chapter-2",
+              "sidebar": "modulesSidebar"
+            },
+            {
+              "id": "modules/module-4/index",
+              "path": "/hackhatonBook/docs/modules/module-4/",
+              "sidebar": "modulesSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "modulesSidebar": {
+              "link": {
+                "path": "/hackhatonBook/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "modules/module-1/index",
+  "title": "Module 1: ROS 2 Middleware & URDFs",
+  "description": "Overview",
+  "source": "@site/docs/modules/module-1/index.md",
+  "sourceDirName": "modules/module-1",
+  "slug": "/modules/module-1/",
+  "permalink": "/hackhatonBook/docs/modules/module-1/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-project-name/tree/main/docs/modules/module-1/index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "modulesSidebar",
+  "previous": {
+    "title": "Introduction to Physical AI & Humanoid Robotics",
+    "permalink": "/hackhatonBook/docs/intro"
+  },
+  "next": {
+    "title": "Chapter 1: Introduction to ROS 2 Middleware",
+    "permalink": "/hackhatonBook/docs/modules/module-1/chapter-1"
+  }
+}

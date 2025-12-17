@@ -1,0 +1,23 @@
+{
+  "id": "intro",
+  "title": "Introduction to Physical AI & Humanoid Robotics",
+  "description": "Welcome to the comprehensive educational resource on Physical AI & Humanoid Robotics. This book provides an in-depth exploration of end-to-end humanoid intelligence, from middleware to cognition, designed for advanced AI and robotics students with Python experience.",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/hackhatonBook/docs/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-project-name/tree/main/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "modulesSidebar",
+  "next": {
+    "title": "Module 1: ROS 2 Middleware & URDFs",
+    "permalink": "/hackhatonBook/docs/modules/module-1/"
+  }
+}

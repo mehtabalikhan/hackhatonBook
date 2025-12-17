@@ -105,6 +105,8 @@
 <!--
   ACTION REQUIRED: Define measurable success criteria.
   These must be technology-agnostic and measurable.
+  Consider the constitution principles: Technical Accuracy, Spec-Driven Authoring,
+  Advanced Learning Clarity, Reproducible Workflows, Grounded AI Responses, Free-Tier Constraint
 -->
 
 ### Measurable Outcomes
@@ -113,3 +115,15 @@
 - **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
 - **SC-003**: [User satisfaction metric, e.g., "90% of users successfully complete primary task on first attempt"]
 - **SC-004**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+
+### Constitution Alignment
+
+**Technical Accuracy**: [Ensure all technical claims in the feature can be verified through authoritative sources]
+
+**Advanced Learning Clarity**: [Feature must be designed for advanced AI and robotics learners with clear explanations]
+
+**Reproducible Workflows**: [Feature implementation must be fully reproducible with clear setup instructions]
+
+**Grounded AI Responses**: [If feature involves AI, responses must be strictly grounded in book content]
+
+**Free-Tier Constraint**: [All technology choices for this feature must work within free-tier service limitations]

@@ -1,0 +1,28 @@
+.learningObjectives {
+  background-color: #f8f9fa;
+  border-left: 4px solid #007cba;
+  padding: 1.5rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.title {
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.objectivesList {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.objectiveItem {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.objectiveItem::marker {
+  color: #007cba;
+}

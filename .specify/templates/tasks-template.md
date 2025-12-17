@@ -211,6 +211,14 @@ Task: "Create [Entity2] model in src/models/[entity2].py"
 
 ## Implementation Strategy
 
+### Constitution Compliance Checkpoints
+
+**Technical Accuracy**: Each task must ensure technical claims are verifiable and properly cited where applicable.
+**Advanced Learning Clarity**: Each task must consider educational value for advanced AI and robotics learners.
+**Reproducible Workflows**: Each task must ensure implementation is reproducible with clear documentation.
+**Grounded AI Responses**: For AI-related tasks, strict grounding mechanisms must prevent hallucinations.
+**Free-Tier Constraint**: Each task must use only free-tier compatible services and technologies.
+
 ### MVP First (User Story 1 Only)
 
 1. Complete Phase 1: Setup

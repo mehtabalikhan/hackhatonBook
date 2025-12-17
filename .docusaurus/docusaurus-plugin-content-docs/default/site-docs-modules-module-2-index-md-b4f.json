@@ -1,0 +1,27 @@
+{
+  "id": "modules/module-2/index",
+  "title": "Module 2: Physics Simulation & Digital Twins",
+  "description": "Overview",
+  "source": "@site/docs/modules/module-2/index.md",
+  "sourceDirName": "modules/module-2",
+  "slug": "/modules/module-2/",
+  "permalink": "/hackhatonBook/docs/modules/module-2/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-project-name/tree/main/docs/modules/module-2/index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "modulesSidebar",
+  "previous": {
+    "title": "Chapter 2: Working with rclpy and Humanoid Robot URDFs",
+    "permalink": "/hackhatonBook/docs/modules/module-1/chapter-2"
+  },
+  "next": {
+    "title": "Chapter 1: Introduction to Physics Simulation and Gazebo",
+    "permalink": "/hackhatonBook/docs/modules/module-2/chapter-1"
+  }
+}

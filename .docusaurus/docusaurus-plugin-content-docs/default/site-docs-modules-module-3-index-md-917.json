@@ -1,0 +1,27 @@
+{
+  "id": "modules/module-3/index",
+  "title": "Module 3: Perception & VSLAM",
+  "description": "Overview",
+  "source": "@site/docs/modules/module-3/index.md",
+  "sourceDirName": "modules/module-3",
+  "slug": "/modules/module-3/",
+  "permalink": "/hackhatonBook/docs/modules/module-3/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-project-name/tree/main/docs/modules/module-3/index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "modulesSidebar",
+  "previous": {
+    "title": "Chapter 2: Digital Twins and Sensor Modeling",
+    "permalink": "/hackhatonBook/docs/modules/module-2/chapter-2"
+  },
+  "next": {
+    "title": "Chapter 1: Introduction to Perception Systems and VSLAM",
+    "permalink": "/hackhatonBook/docs/modules/module-3/chapter-1"
+  }
+}

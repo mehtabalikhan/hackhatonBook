@@ -31,7 +31,17 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+**Technical Accuracy and Source Verifiability**: All technical claims and implementation approaches must be verifiable and properly cited where applicable. Ensure any third-party libraries or techniques used are well-documented and reputable.
+
+**Spec-Driven Authoring**: Implementation plan must align with the feature specification and follow the systematic development approach outlined in the constitution.
+
+**Advanced Learning Clarity**: All implementation decisions must consider the educational value for advanced AI and robotics learners, with clear documentation and examples.
+
+**Reproducible Workflows**: The implementation plan must ensure all components are reproducible with clear setup instructions and configuration.
+
+**Grounded AI Responses**: If implementing AI components, strict grounding mechanisms must be planned to prevent hallucinations.
+
+**Free-Tier Dependency Constraint**: All technology choices must work within free-tier service limitations with clear justification if paid services are necessary.
 
 ## Project Structure
 

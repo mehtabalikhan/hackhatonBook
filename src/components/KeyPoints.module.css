@@ -1,0 +1,28 @@
+.keyPoints {
+  background-color: #fff3cd;
+  border-left: 4px solid #ffc107;
+  padding: 1.5rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.title {
+  color: #856404;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.pointsList {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.pointItem {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.pointItem::marker {
+  color: #ffc107;
+}

@@ -1,0 +1,321 @@
+{
+  "entrypoints": [
+    "main"
+  ],
+  "origins": {
+    "237": [
+      237
+    ],
+    "17896441": [
+      869,
+      401
+    ],
+    "main": [
+      354,
+      869,
+      792
+    ],
+    "runtime~main": [
+      792,
+      869,
+      354
+    ],
+    "08e5e0ee": [
+      784
+    ],
+    "0e384e19": [
+      976
+    ],
+    "178a816b": [
+      959
+    ],
+    "1ce519fa": [
+      588
+    ],
+    "420defc4": [
+      837
+    ],
+    "58d54bdf": [
+      877
+    ],
+    "5e95c892": [
+      647
+    ],
+    "8e4f0d46": [
+      566
+    ],
+    "917a9f6d": [
+      262
+    ],
+    "9abc6861": [
+      133
+    ],
+    "a7456010": [
+      235
+    ],
+    "a7bd4aaa": [
+      98
+    ],
+    "a87cb826": [
+      956
+    ],
+    "a94703ab": [
+      869,
+      48
+    ],
+    "aa5b24ff": [
+      346
+    ],
+    "aba21aa0": [
+      742
+    ],
+    "b25b173d": [
+      3
+    ],
+    "b3b653e4": [
+      905
+    ],
+    "b4f27dae": [
+      202
+    ],
+    "c4f5d8e4": [
+      869,
+      634
+    ],
+    "styles": [
+      48,
+      354,
+      401,
+      634,
+      792,
+      869
+    ]
+  },
+  "assets": {
+    "3": {
+      "js": [
+        {
+          "file": "assets/js/b25b173d.c05667fa.js",
+          "hash": "094687a5838574b7",
+          "publicPath": "/hackhatonBook/assets/js/b25b173d.c05667fa.js"
+        }
+      ]
+    },
+    "48": {
+      "js": [
+        {
+          "file": "assets/js/a94703ab.fd76ffb1.js",
+          "hash": "82354c6903cc3262",
+          "publicPath": "/hackhatonBook/assets/js/a94703ab.fd76ffb1.js"
+        }
+      ]
+    },
+    "98": {
+      "js": [
+        {
+          "file": "assets/js/a7bd4aaa.32cf2b7a.js",
+          "hash": "85125c5c4ca59967",
+          "publicPath": "/hackhatonBook/assets/js/a7bd4aaa.32cf2b7a.js"
+        }
+      ]
+    },
+    "133": {
+      "js": [
+        {
+          "file": "assets/js/9abc6861.b044709e.js",
+          "hash": "f679634b5160dc0f",
+          "publicPath": "/hackhatonBook/assets/js/9abc6861.b044709e.js"
+        }
+      ]
+    },
+    "202": {
+      "js": [
+        {
+          "file": "assets/js/b4f27dae.73fa8fd9.js",
+          "hash": "fc00317f3c46cd97",
+          "publicPath": "/hackhatonBook/assets/js/b4f27dae.73fa8fd9.js"
+        }
+      ]
+    },
+    "235": {
+      "js": [
+        {
+          "file": "assets/js/a7456010.36099bd8.js",
+          "hash": "0818ce401fd82a34",
+          "publicPath": "/hackhatonBook/assets/js/a7456010.36099bd8.js"
+        }
+      ]
+    },
+    "237": {
+      "js": [
+        {
+          "file": "assets/js/237.65412e97.js",
+          "hash": "fb7d29959d39c46d",
+          "publicPath": "/hackhatonBook/assets/js/237.65412e97.js"
+        }
+      ]
+    },
+    "262": {
+      "js": [
+        {
+          "file": "assets/js/917a9f6d.e8a02c00.js",
+          "hash": "c685f870226fade0",
+          "publicPath": "/hackhatonBook/assets/js/917a9f6d.e8a02c00.js"
+        }
+      ]
+    },
+    "346": {
+      "js": [
+        {
+          "file": "assets/js/aa5b24ff.c9515926.js",
+          "hash": "1a0645abdd8914bd",
+          "publicPath": "/hackhatonBook/assets/js/aa5b24ff.c9515926.js"
+        }
+      ]
+    },
+    "354": {
+      "js": [
+        {
+          "file": "assets/js/runtime~main.7cb9baa9.js",
+          "hash": "d569911bfba16ade",
+          "publicPath": "/hackhatonBook/assets/js/runtime~main.7cb9baa9.js"
+        }
+      ]
+    },
+    "401": {
+      "js": [
+        {
+          "file": "assets/js/17896441.2905e944.js",
+          "hash": "5e401c6942f28701",
+          "publicPath": "/hackhatonBook/assets/js/17896441.2905e944.js"
+        }
+      ]
+    },
+    "566": {
+      "js": [
+        {
+          "file": "assets/js/8e4f0d46.a7acce98.js",
+          "hash": "b3aac47a083b889a",
+          "publicPath": "/hackhatonBook/assets/js/8e4f0d46.a7acce98.js"
+        }
+      ]
+    },
+    "588": {
+      "js": [
+        {
+          "file": "assets/js/1ce519fa.45a161d1.js",
+          "hash": "38bf1c5a8a9eb0d6",
+          "publicPath": "/hackhatonBook/assets/js/1ce519fa.45a161d1.js"
+        }
+      ]
+    },
+    "634": {
+      "js": [
+        {
+          "file": "assets/js/c4f5d8e4.a8e12648.js",
+          "hash": "63b68cc664b5155a",
+          "publicPath": "/hackhatonBook/assets/js/c4f5d8e4.a8e12648.js"
+        }
+      ]
+    },
+    "647": {
+      "js": [
+        {
+          "file": "assets/js/5e95c892.338e6e24.js",
+          "hash": "c30c6889aeb0bf11",
+          "publicPath": "/hackhatonBook/assets/js/5e95c892.338e6e24.js"
+        }
+      ]
+    },
+    "742": {
+      "js": [
+        {
+          "file": "assets/js/aba21aa0.c4a0227c.js",
+          "hash": "a3c4af4fd62228b2",
+          "publicPath": "/hackhatonBook/assets/js/aba21aa0.c4a0227c.js"
+        }
+      ]
+    },
+    "784": {
+      "js": [
+        {
+          "file": "assets/js/08e5e0ee.9cd833f9.js",
+          "hash": "8befabe1d9de56c0",
+          "publicPath": "/hackhatonBook/assets/js/08e5e0ee.9cd833f9.js"
+        }
+      ]
+    },
+    "792": {
+      "js": [
+        {
+          "file": "assets/js/main.60709fe3.js",
+          "hash": "f5bf2cbedb5da14b",
+          "publicPath": "/hackhatonBook/assets/js/main.60709fe3.js"
+        }
+      ]
+    },
+    "837": {
+      "js": [
+        {
+          "file": "assets/js/420defc4.ffd75c0d.js",
+          "hash": "9a26334aef79a017",
+          "publicPath": "/hackhatonBook/assets/js/420defc4.ffd75c0d.js"
+        }
+      ]
+    },
+    "869": {
+      "css": [
+        {
+          "file": "assets/css/styles.ecad26fa.css",
+          "hash": "e8d6391012f1d726",
+          "publicPath": "/hackhatonBook/assets/css/styles.ecad26fa.css"
+        }
+      ]
+    },
+    "877": {
+      "js": [
+        {
+          "file": "assets/js/58d54bdf.609f9e71.js",
+          "hash": "82c3f7c758429e9a",
+          "publicPath": "/hackhatonBook/assets/js/58d54bdf.609f9e71.js"
+        }
+      ]
+    },
+    "905": {
+      "js": [
+        {
+          "file": "assets/js/b3b653e4.31de7d33.js",
+          "hash": "c5bfea790b0edf58",
+          "publicPath": "/hackhatonBook/assets/js/b3b653e4.31de7d33.js"
+        }
+      ]
+    },
+    "956": {
+      "js": [
+        {
+          "file": "assets/js/a87cb826.27e7b94f.js",
+          "hash": "66ecc4163959e5a1",
+          "publicPath": "/hackhatonBook/assets/js/a87cb826.27e7b94f.js"
+        }
+      ]
+    },
+    "959": {
+      "js": [
+        {
+          "file": "assets/js/178a816b.b04953ee.js",
+          "hash": "7826b273647cbf78",
+          "publicPath": "/hackhatonBook/assets/js/178a816b.b04953ee.js"
+        }
+      ]
+    },
+    "976": {
+      "js": [
+        {
+          "file": "assets/js/0e384e19.8845802c.js",
+          "hash": "0381cbef60b82a47",
+          "publicPath": "/hackhatonBook/assets/js/0e384e19.8845802c.js"
+        }
+      ]
+    }
+  }
+}

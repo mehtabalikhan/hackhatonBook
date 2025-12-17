@@ -1,0 +1,117 @@
+{
+  "/hackhatonBook/__docusaurus/debug-c1a": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---hackhaton-book-docusaurus-debugb-38-493"
+    }
+  },
+  "/hackhatonBook/__docusaurus/debug/config-20a": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---hackhaton-book-docusaurus-debugb-38-493"
+    }
+  },
+  "/hackhatonBook/__docusaurus/debug/content-316": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---hackhaton-book-docusaurus-debugb-38-493"
+    },
+    "__props": "__props---hackhaton-book-docusaurus-debug-content-53-d-031"
+  },
+  "/hackhatonBook/__docusaurus/debug/globalData-3b4": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---hackhaton-book-docusaurus-debugb-38-493"
+    }
+  },
+  "/hackhatonBook/__docusaurus/debug/metadata-891": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---hackhaton-book-docusaurus-debugb-38-493"
+    }
+  },
+  "/hackhatonBook/__docusaurus/debug/registry-445": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---hackhaton-book-docusaurus-debugb-38-493"
+    }
+  },
+  "/hackhatonBook/__docusaurus/debug/routes-fe1": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---hackhaton-book-docusaurus-debugb-38-493"
+    }
+  },
+  "/hackhatonBook/docs-ab1": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---hackhaton-book-docsaba-d96"
+    }
+  },
+  "/hackhatonBook/docs-1da": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---hackhaton-book-docsaa-5-a1d"
+  },
+  "/hackhatonBook/docs-06b": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/hackhatonBook/docs/intro-437": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackhaton-book-docs-intro-0-e-3-5e1"
+  },
+  "/hackhatonBook/docs/modules/module-1/-220": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackhaton-book-docs-modules-module-1-b-25-da2"
+  },
+  "/hackhatonBook/docs/modules/module-1/chapter-1-a08": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackhaton-book-docs-modules-module-1-chapter-1-b-3-b-9c6"
+  },
+  "/hackhatonBook/docs/modules/module-1/chapter-2-177": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackhaton-book-docs-modules-module-1-chapter-2178-199"
+  },
+  "/hackhatonBook/docs/modules/module-2/-20c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackhaton-book-docs-modules-module-2-b-4-f-bea"
+  },
+  "/hackhatonBook/docs/modules/module-2/chapter-1-234": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackhaton-book-docs-modules-module-2-chapter-158-d-2da"
+  },
+  "/hackhatonBook/docs/modules/module-2/chapter-2-b4a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackhaton-book-docs-modules-module-2-chapter-2420-c0c"
+  },
+  "/hackhatonBook/docs/modules/module-3/-e57": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackhaton-book-docs-modules-module-3-917-5e4"
+  },
+  "/hackhatonBook/docs/modules/module-3/chapter-1-109": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackhaton-book-docs-modules-module-3-chapter-18-e-4-853"
+  },
+  "/hackhatonBook/docs/modules/module-3/chapter-2-29b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackhaton-book-docs-modules-module-3-chapter-208-e-d08"
+  },
+  "/hackhatonBook/docs/modules/module-4/-0d4": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackhaton-book-docs-modules-module-4-1-ce-53f"
+  },
+  "/hackhatonBook/docs/modules/module-4/chapter-1-472": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackhaton-book-docs-modules-module-4-chapter-1-a-87-3d6"
+  },
+  "/hackhatonBook/docs/modules/module-4/chapter-2-a2f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---hackhaton-book-docs-modules-module-4-chapter-29-ab-ca6"
+  },
+  "/hackhatonBook/-6a3": {
+    "__comp": "__comp---site-src-pages-index-jsc-4-f-f99",
+    "__context": {
+      "plugin": "plugin---hackhaton-book-a-74-46c"
+    },
+    "config": "config---hackhaton-book-5-e-9-b6f"
+  }
+}
