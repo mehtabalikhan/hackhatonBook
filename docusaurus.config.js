@@ -11,11 +11,11 @@ const config = {
   url: 'https://your-username.github.io', // Replace with your site's URL
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub Pages, this is usually '/<projectName>/'
-  baseUrl: '/hackhatonBook/',
+  baseUrl: '/',
 
   // GitHub pages deployment config.
   organizationName: 'your-organization', // Usually your GitHub org/user name
-  projectName: 'hackhatonBook', // Usually your repo name
+  projectName: '/', // Usually your repo name
   deploymentBranch: 'gh-pages', // Branch that GitHub Pages will deploy from
 
   onBrokenLinks: 'throw',
