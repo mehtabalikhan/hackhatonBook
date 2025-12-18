@@ -1,5 +1,4 @@
-<<<<<<< HEAD(old content)=======(new content)
->>>>>>> branch-name
+<<<<<<< HEAD
 # AI-Driven Book on Physical AI & Humanoid Robotics
 
 This project implements an AI-driven book on Physical AI & Humanoid Robotics with an integrated RAG chatbot. The system provides educational content with strict grounding to prevent hallucinations while maintaining technical accuracy for advanced learners.
